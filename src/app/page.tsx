@@ -6,7 +6,7 @@ export default function Home() {
       <div className="text-center space-y-6 w-full">
         <div className="w-[98vw] sm:w-[86vw] md:w-[62vw] lg:w-[47vw] mx-auto">
           <Image
-            src="/BR.svg"
+            src="/Stamp.png"
             alt="Betsy Ross Clocks logo"
             width={0}
             height={0}
